@@ -33,6 +33,10 @@ verifier = JWTVerifier(jwks, algorithms=["RS256"], audience="my-api", issuer="ht
 claims = await verifier.verify(token)
 ```
 
+<p align="center">
+  <img src="docs/assets/jwks-client-sticker.png" alt="jwks-client sticker" width="240">
+</p>
+
 ## Install
 
 ```bash
